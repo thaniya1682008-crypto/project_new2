@@ -1,0 +1,418 @@
+<html>
+
+<head>
+    <title> project</title>
+    <style>
+        body {
+            background-image: url(background.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        nav {
+            background-color: rgb(129, 132, 193);
+            display: flex;
+            font-weight: bolder;
+            font-family: cursive;
+            justify-content: space-between;
+            align-items: right;
+            font-size: 60px;
+            color: Black;
+            height: 100px;
+        }
+
+        .location {
+            font-weight: bolder;
+            font-family: cursive;
+            text-emphasis-color: rgb(182, 182, 255);
+            justify-content: space-evenly;
+            justify-items: left;
+        }
+
+        .search {
+            display: flex;
+            width: 60%;
+            border: 2px solid rgb(17, 13, 9);
+            border-radius: 100px;
+            overflow: hidden;
+            font-size: large;
+        }
+
+        .search input {
+            flex: 1;
+            padding: 10px 30px;
+            background: rgb(233, 227, 226);
+            border: none;
+
+
+        }
+
+        .search button {
+            width: 70px;
+            border: none;
+            background: rgb(191, 193, 193);
+            font-size: 60px;
+        }
+
+        .items {
+            background-color: rgb(156, 165, 173);
+            display: flex;
+            font-weight: bolder;
+            font-family: cursive;
+            font-size: x-large;
+            align-items: center;
+            justify-content: space-around;
+            padding: 15px;
+            height: 40px;
+        }
+
+        .product {
+            background-color: rgb(143, 143, 143);
+            display: flex;
+            height: 600px;
+            border: 5px solid rgb(0, 0, 0);
+            border-radius: 20px;
+            padding: 90px;
+            width: 58%;
+            overflow: hidden;
+            flex-direction: row;
+            gap: 40px;
+            align-items: flex-start;
+            justify-content: flex-start;
+            float: left;
+        }
+
+
+        .product-image {
+            border-radius: 10px;
+            height: 400px;
+            width: 350px;
+
+        }
+
+        .left-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 300px;
+        }
+
+        .below-parts {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .del {
+            font-size: 20px;
+            font-weight: bold;
+            padding: 1px;
+            background-color: #f0f2f2;
+            border: 1px solid#d5d9d9;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+            height: 90px;
+            width: 80px;
+        }
+
+        .save {
+            font-size: 20px;
+            font-weight: bold;
+            padding: 1px;
+            background-color: #f0f2f2;
+            border: 1px solid#d5d9d9;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+            height: 90px;
+            width: 100px;
+        }
+
+        .qtn-box {
+            display: flex;
+            justify-content: space-around;
+            background-color: rgb(235, 232, 232);
+            margin-top: 5px;
+            border-radius: 10px;
+            padding: 10px;
+            flex-direction: row;
+            overflow: hidden;
+            width: 180px;
+            color: black;
+            font-family: monospace;
+            font-size: 75%;
+            height: 55;
+        }
+
+        .product-details {
+            background-color: rgba(200, 238, 248, 0.845);
+            position: static;
+            width: 50%;
+            height: 500px;
+            padding: 20px;
+            border-radius: 12px;
+            font-size: 30px;
+            line-height: 1.6;
+            font-family: 'Lucida Sans';
+        }
+
+        .minus {
+            width: 30px;
+        }
+
+        .plus {
+            width: 30px;
+        }
+
+        .right-box {
+            display: flex;
+            height: 250;
+            width: 16%;
+            background-color: rgb(255, 255, 255);
+            border: 1px solid rgb(206, 204, 204);
+            border-radius: 8px;
+            padding: 16px;
+            overflow: hidden;
+            flex: 1;
+            line-height: 1.5;
+            text-align: right;
+            margin-left: auto;
+            flex-direction: column;
+            align-items: flex-end;
+            float: right;
+            font-family: 'Franklin Gothic Medium';
+            box-shadow: 0 2px 5px rgba(0, 0, 0.05);
+        }
+
+        .subtotal {
+            font-weight: normal;
+            margin-bottom: 16px;
+            color: #0f1111;
+            font-size: 50px;
+            text-align: left;
+            justify-content: flex-start;
+        }
+
+        .subtotal span {
+            font-weight: bold;
+            font-size: 45px;
+            text-align: right;
+
+
+        }
+
+        .buy-btn {
+            height: 110px;
+            width: 100%;
+            background-color: rgba(200, 238, 248, 0.845);
+            border: 1px solid rgba(105, 221, 250, 0.845);
+            border-radius: 80px;
+            padding: 10px;
+            font-size: 35px;
+            font-family: fantasy;
+            font-weight: 400;
+            color: black;
+            overflow: hidden;
+            font-stretch: expanded;
+            justify-content: end;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <img src="ed.jpeg" height=100px width=250px>
+        <marquee behavior="alternate" direction:"left">WELCOME TO OUR STORE!!</marquee>
+        <div class="search">
+            <input type="text" placeholder="decor,wallhangings,showpieces,crafts...............">
+            <button>🔍</button>
+        </div>
+    </nav>
+    <nav class="items">
+        <span>⇶All</span>
+        <span>|</span>
+        <span>Mobiles</span>
+        <span>|</span>
+        <span>Today's Deals</span>
+        <span>|</span>
+        <span>Coupons</span>
+        <span>|</span>
+        <span>Flights</span>
+        <span>|</span>
+        <span>Electronics</span>
+        <span>|</span>
+        <span>Computers</span>
+        <span>|</span>
+        <span>Fashion</span>
+        <span>|</span>
+        <span>Home&Kitchen</span>
+    </nav>
+
+    <body>
+        <nav class="product">
+            <div class="left-container">
+                <img src="air1.jpeg" class="product-image">
+                <div class="qtn-box">
+                    <button class="minus" onclick="changeQty1(-1)">-</button>
+                    <span id="num1">1</span>
+                    <button class="plus" onclick="changeQty1(1)">+</button>
+                </div>
+                <div class="below-parts">
+                    <button class="del"> <span>🗑️</span>delete</button>
+                    <button class="save"> <span>📎</span>save later</button>
+                </div>
+            </div>
+
+            <div class="product-details">
+                <font color="brown">Product Details :</font><br>
+                <b>Apple Model:</b><i> AirPods Pro 2nd Gen</i><br>
+                <b>Model:</b> <i>AirPods Pro 2nd Gen</i><br>
+                <b> Features:</b><i> ANC, Spatial Audio, MagSafe</i><br>
+                <b> Smart Touch Display: </b><i>The charging case includes a color touch screen to check battery
+                    percentages,
+                    change tracks,
+                    adjust settings</i><br>
+                <b>Sound Quality:</b><i> Equipped with 13mm dynamic drivers thatprovide deep bass andclear audio. </i>
+            </div>
+        </nav>
+
+        <nav class="right-box">
+            <h3 class="subtotal">Subtotal : <span id="total-price">₹14,900</span></h3>
+            <button class="buy-btn">Proceed to Buy</button>
+        </nav>
+
+        <script>
+            let n1 = 1;
+            function changeQty1(v) {
+                n1 += v;
+                if (n1 < 1) n1 = 1;
+                document.getElementById("num1").innerText = n1;
+            }    
+        </script>
+
+
+        <nav class="product">
+            <div class="left-container">
+                <img src="images.jpg" class="product-image">
+                <div class="qtn-box">
+                    <button class="minus" onclick="changeQty2(-1)">-</button>
+                    <span id="num2">1</span>
+                    <button class="plus" onclick="changeQty2(1)">+</button>
+                </div>
+                <div class="below-parts">
+                    <button class="del"> <span>🗑️</span>delete</button>
+                    <button class="save"> <span>📎</span>save later</button>
+                </div>
+            </div>
+
+            <div class="product-details">
+                <font color="brown">Product Details :</font><br>
+                • Display: 6.3-inch Super Retina XDR OLED display with ProMotion 120Hz, Dynamic Island, and 3,000 nits
+                peak outdoor brightness.
+                • Cameras: 48MP Dual Fusion main and ultra-wide rear system, plus an 18MP Center Stage front selfie
+                camera.
+                • Storage & Colors: Available in 256GB and 512GB options across Black, White, Mist Blue, Sage, and
+                Lavender finishes.
+            
+            </div>
+        </nav>
+
+        <nav class="right-box">
+            <h3 class="subtotal">Subtotal : <span id="total-price">₹99,900</span></h3>
+            <button class="buy-btn">Proceed to Buy</button>
+        </nav>
+        
+        <script>
+            let n2 = 1;
+            function changeQty2(v) {
+                n2 += v;
+                if (n2 < 1) n2 = 1;
+                document.getElementById("num2").innerText = n2;
+            }    
+        </script>
+
+
+
+
+        <nav class="product">
+            <div class="left-container">
+                <img src="laptop.jpeg" class="product-image">
+                <div class="qtn-box">
+                    <button class="minus" onclick="changeQty3(-1)">-</button>
+                    <span id="num3">1</span>
+                    <button class="plus" onclick="changeQty3(1)">+</button>
+                </div>
+                <div class="below-parts">
+                    <button class="del"> <span>🗑️</span>delete</button>
+                    <button class="save"> <span>📎</span>save later</button>
+                </div>
+            </div>
+
+            <div class="product-details">
+                <font color="brown">Product Details :</font><br>
+                • Processors: Powered by Intel Core (i3, i5, Ultra series), AMD Ryzen (including Ryzen AI), and Qualcomm
+                Snapdragon X chips.
+                • Displays: Ranging from 12-inch detachables to 16-inch 2K OLED and Full HD anti-glare panels.
+                • Memory & Storage: Configurations generally span from 8GB RAM up to 128GB RAM, paired with fast PCIe
+                NVMe SSD 
+                </div>
+        </nav>
+
+        <nav class="right-box">
+            <h3 class="subtotal">Subtotal : <span id="total-price">₹80,000</span></h3>
+            <button class="buy-btn">Proceed to Buy</button>
+        </nav>
+                <script>
+            let n3 = 1;
+            function changeQty3(v) {
+                n3 += v;
+                if (n3 < 1) n3 = 1;
+                document.getElementById("num3").innerText = n3;
+            }    
+        </script>
+
+
+
+
+        <nav class="product">
+            <div class="left-container">
+                <img src="watch.jpeg" class="product-image">
+                <div class="qtn-box">
+                    <button class="minus" onclick="changeQty4(-1)">-</button>
+                    <span id="num4">1</span>
+                    <button class="plus" onclick="changeQty4(1)">+</button>
+                </div>
+                <div class="below-parts">
+                    <button class="del"> <span>🗑️</span>delete</button>
+                    <button class="save"> <span>📎</span>save later</button>
+                </div>
+            </div>
+
+            <div class="product-details">
+                <font color="brown">Product Details :</font><br>
+                • Case: The outer metal box that holds the inside parts.
+• Dial: The front face with numbers or marks.
+• Crystal: The clear glass cover on top.
+• Crown: The small side knob used to set the time or wind the mainspring.
+• Strap: The band that holds the piece to your wrist.
+            </div>
+        </nav>
+
+        <nav class="right-box">
+            <h3 class="subtotal">Subtotal : <span id="total-price">₹3000</span></h3>
+            <button class="buy-btn">Proceed to Buy</button>
+        </nav>
+
+        <script>
+            let n4 = 1;
+            function changeQty4(v) {
+                n4 += v;
+                if (n4 < 1) n4 = 1;
+                document.getElementById("num4").innerText = n4;
+            }    
+        </script>
+
+
+    </body>
+
+</html>
